@@ -1,0 +1,6 @@
+{
+  "name": "고담정 어탕 & 메밀막국수",
+  "description": "부산 금정구 서동 맛집 고담정 어탕 & 메밀막국수 공식 홈페이지 및 예약 서비스",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
